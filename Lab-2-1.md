@@ -2,16 +2,30 @@
 
 > 💡 Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
 
-pass
+`enable`
+
+`configure terminal`
+
+`exit`
 
 > 💡 Commands to create VLANS on switch
 
-pass
+```
+enable
+vlan database
+vlan VLAN_NUM name VLAN_NAME
+```
 
 > 💡 Setting access and trunk ports on switch
 
-pass
+```
+interface range FastEthernet 0/x
+switchport access vlan x
+```
 
 > 💡 Configure interfaces in "ranges"
 
-pass
+```
+interface range FastEthernet 0/x-y
+switchport access vlan x
+```
