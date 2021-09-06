@@ -8,6 +8,12 @@
 
 `exit` | Exit whatever mode or configuration user is currently in.
 
+You can use Up and Down arrows to go through recently typed commands. 
+
+Typing a question mark `?` will show what options you can type in the current mode or to complete a command. 
+
+Using the Tab key will autocomplete a command or option.
+
 > 💡 Commands to create VLANS on switch
 
 ```
@@ -19,13 +25,17 @@ vlan VLAN_NUM name VLAN_NAME
 > 💡 Setting access and trunk ports on switch
 
 ```
+enable
+config terminal
 interface range FastEthernet 0/x
-switchport access vlan z
+switchport access/trunk vlan z
 ```
 
 > 💡 Configure interfaces in "ranges"
 
 ```
+enable
+config terminal
 interface range FastEthernet 0/x-y
 switchport access vlan z
 ```
