@@ -39,3 +39,13 @@ config terminal
 interface range FastEthernet 0/x-y
 switchport access vlan z
 ```
+
+> 💡 Routing VLANS on Layer 3 Switch
+
+```
+enable
+config terminal
+ip routing (turns on routing)
+interface vlan <NUMBER>
+ip address <IP> <SUBNET MASK>
+```
