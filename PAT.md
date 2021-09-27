@@ -1,0 +1,1 @@
+Commands to configure PAT with explanation so you can do it in future!
