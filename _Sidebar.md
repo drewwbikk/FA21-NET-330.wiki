@@ -2,6 +2,6 @@
 
 [[Lab 2-1]]
 
-[[Lab 3-3]]
+[[DHCP in Packet Tracer]]
 
 [[Lab 4-1]]
