@@ -1,8 +1,10 @@
 ## Configuring PAT
 
-### Configure router interfaces.
+#### Configure Routing
 
-### Configure routing.
+Configure router interfaces.
+
+Configure routing.
 
 ### Configure PAT:
 
