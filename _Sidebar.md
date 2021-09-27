@@ -2,6 +2,8 @@
 
 [[Lab 2-1]]
 
-[[DHCP in Packet Tracer]]
+Lab 3-3 [[DHCP in Packet Tracer]]
 
 [[Lab 4-1]]
+
+Lab 5-1 [[Static Nat]]
