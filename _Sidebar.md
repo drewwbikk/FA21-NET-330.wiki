@@ -9,3 +9,5 @@ Lab 3-3 [[DHCP in Packet Tracer]]
 Lab 5-1 [[Static Nat]]
 
 Lab 5-2 [[PAT]]
+
+Lab 7-1 [[OSPF]]
