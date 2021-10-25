@@ -8,3 +8,7 @@
 2. Add all of the Directly Connected Networks on that router
     * Network address with **wildcard mask** and **area #**
     * `#(config-router) network 192.168.3.0 0.0.0.255 area 0`
+
+* To disable OSPF
+    * Useful if OSPF needs to be reconfigured
+    * `#(config) no router OSPF instance_number`
