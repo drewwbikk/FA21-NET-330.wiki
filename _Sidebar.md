@@ -11,3 +11,5 @@ Lab 5-1 [[Static Nat]]
 Lab 5-2 [[PAT]]
 
 Lab 7-1 [[OSPF]]
+
+Lab 8-2 [[BGP]]
