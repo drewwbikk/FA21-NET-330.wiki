@@ -2,14 +2,16 @@
 
 [[Lab 2-1]]
 
-Lab 3-3 [[DHCP in Packet Tracer]]
+[[Lab 3-3 DHCP | DHCP in Packet Tracer]]
 
 [[Lab 4-1]]
 
-Lab 5-1 [[Static Nat]]
+[[Lab 5-1 [[Static Nat]]
 
-Lab 5-2 [[PAT]]
+[[Lab 5-2 PAT | PAT]]
 
-Lab 7-1 [[OSPF]]
+[[Lab 7-1 OSPF | OSPF]]
 
-Lab 8-2 [[BGP]]
+[[Lab 8-2 BGP | BGP]]
+
+[[Lab 9-1 IPSEC | IPSEC]]
