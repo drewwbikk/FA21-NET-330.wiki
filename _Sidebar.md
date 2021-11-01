@@ -1,10 +1,10 @@
 [[Home]]
 
-[[Lab 2-1]]
+[[Lab 2-1 Subnet Design | Lab 2-1]]
 
 [[Lab 3-3 DHCP | DHCP in Packet Tracer]]
 
-[[Lab 4-1]]
+[[Lab 4-1 Packet Tracer Tips | Lab 4-1]]
 
 [[Lab 5-1 Static Nat | Static Nat]]
 
