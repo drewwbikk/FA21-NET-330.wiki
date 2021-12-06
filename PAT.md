@@ -13,19 +13,19 @@ Define "Inside" and "Outside" interfaces. See [[Static NAT]].
 #### Create an Address Pool:
 
 ```
-Router(config)#ip pool <pool_name> <public_ip_range_lower> <public_ip_range_higher> netmask <netmask>
+Router(config)#ip nat pool <pool_name> <public_ip_range_lower> <public_ip_range_higher> netmask <netmask>
 ```
 
 For example, on a network with one public IP in the pool:
 
 ```
-Router(config)#ip pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+Router(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
 ```
 
 For example, on a network with more than one public IP in the pool:
 
 ```
-Router(config)#ip pool test 30.0.0.120 30.0.0.125 netmask 255.0.0.0
+Router(config)#ip nat pool test 30.0.0.120 30.0.0.125 netmask 255.0.0.0
 ```
 
 #### Create an access-list
